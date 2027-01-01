@@ -1,0 +1,1240 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta name="description" content="2027譚家跨年溫泉旅遊｜苗栗泰安兩天一夜行程與行前清單">
+  <title>2027譚家跨年溫泉旅遊｜苗栗泰安</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.98.0/dist/umd/lucide.min.js" defer></script>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #EFECE6;
+      --surface: #F6F4F0;
+      --card: #FFFFFF;
+      --ink: #262A29;
+      --muted: #747872;
+      --wood: #9C7A54;
+      --wood-dark: #76583A;
+      --forest: #3F5246;
+      --forest-light: #E9EEE9;
+      --border: #DED8CE;
+      --shadow: 0 8px 28px rgba(48, 43, 35, .07);
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans TC", sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+    .page { width: min(100%, 680px); margin: 0 auto; padding: 18px 16px 42px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 30px 23px 24px;
+      border-radius: 26px;
+      color: #fff;
+      background: linear-gradient(138deg, rgba(38, 49, 42, .97), rgba(63, 82, 70, .91)), #3F5246;
+      box-shadow: var(--shadow);
+    }
+    .hero::after {
+      position: absolute;
+      right: -48px;
+      bottom: -95px;
+      width: 240px;
+      height: 240px;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 50%;
+      box-shadow: 0 0 0 28px rgba(255,255,255,.035), 0 0 0 58px rgba(255,255,255,.025);
+      content: "";
+      pointer-events: none;
+    }
+    .eyebrow { margin: 0 0 8px; color: #D7C5AA; font-size: 12px; font-weight: 700; letter-spacing: .16em; }
+    h1 { position: relative; z-index: 1; margin: 0; font-size: clamp(25px, 7vw, 34px); line-height: 1.35; letter-spacing: .015em; }
+    .hero-subtitle { margin: 8px 0 0; color: rgba(255,255,255,.86); font-size: 14px; }
+    .hero-date { margin: 3px 0 0; color: rgba(255,255,255,.68); font-size: 12px; letter-spacing: .025em; }
+    .countdown {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-top: 23px;
+      padding: 13px 15px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 15px;
+      background: rgba(255,255,255,.09);
+    }
+    .countdown-icon { flex: 0 0 auto; color: #E3C99F; }
+    .countdown-label { color: rgba(255,255,255,.72); font-size: 11px; }
+    .countdown-value { font-size: 15px; font-weight: 700; letter-spacing: .025em; }
+    .family { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+    .family-label { flex-basis: 100%; color: rgba(255,255,255,.67); font-size: 11px; }
+    .person { padding: 4px 10px; border: 1px solid rgba(255,255,255,.19); border-radius: 999px; background: rgba(255,255,255,.1); font-size: 12px; }
+    .quick-actions { position: sticky; z-index: 5; top: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px -2px 24px; padding: 9px 2px; background: rgba(239,236,230,.94); backdrop-filter: blur(12px); }
+    .quick-action {
+      display: flex;
+      min-height: 56px;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 7px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--card);
+      color: var(--forest);
+      text-align: center;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(48,43,35,.035);
+    }
+    .quick-action svg { width: 17px; height: 17px; flex: 0 0 auto; }
+    section { margin-top: 27px; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin: 0 2px 12px; }
+    .section-kicker { display: block; margin-bottom: 2px; color: var(--wood); font-size: 10px; font-weight: 800; letter-spacing: .15em; }
+    h2 { margin: 0; font-size: 20px; line-height: 1.4; }
+    .lead-card {
+      position: relative;
+      overflow: hidden;
+      padding: 21px 19px 19px;
+      border: 1px solid rgba(118,88,58,.16);
+      border-radius: var(--radius);
+      background: linear-gradient(130deg, #fff 0%, #F7F1E8 100%);
+      box-shadow: var(--shadow);
+    }
+    .highlight-details { margin-top: 0; }
+    .highlight-summary {
+      display: flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #fff;
+      cursor: pointer;
+      list-style: none;
+    }
+    .highlight-summary::-webkit-details-marker { display: none; }
+    .highlight-summary::marker { content: ""; }
+    .highlight-summary .section-heading { min-width: 0; margin: 0; }
+    .highlight-summary h2 { font-family: "Noto Serif TC", serif; }
+    .highlight-toggle {
+      flex: 0 0 auto;
+      color: var(--wood-dark);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .highlight-toggle::after { content: "＋"; margin-left: 5px; }
+    .highlight-details[open] .highlight-toggle::after { content: "－"; }
+    .highlight-details > .lead-card { margin-top: 10px; }
+    .highlight-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
+    .highlight-links a {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 7px 11px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: #fff;
+      color: var(--wood-dark);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .highlight-links svg { width: 16px; height: 16px; stroke-width: 1.5; }
+    .lead-card::before { position: absolute; top: 0; left: 0; width: 5px; height: 100%; background: var(--wood); content: ""; }
+    .lead-label { display: inline-flex; align-items: center; gap: 6px; color: var(--wood-dark); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+    .lead-card h3 { margin: 6px 0 2px; font-size: 22px; }
+    .lead-address { margin: 0; color: var(--muted); font-size: 12px; }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 17px 0; }
+    .fact { padding: 11px 12px; border-radius: 13px; background: rgba(156,122,84,.09); }
+    .fact-label { display: block; color: var(--muted); font-size: 10px; }
+    .fact-value { display: block; color: var(--wood-dark); font-size: 14px; font-weight: 800; }
+    .facility-guide { margin: 14px 0 0; overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+    .facility-image-button { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+    .facility-guide img { display: block; width: 100%; height: auto; }
+    .facility-guide figcaption { padding: 8px 10px; color: var(--muted); font-size: 11px; }
+    .destination-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin: 12px 0; }
+    .destination-photo { min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 12px; background: #fff; }
+    .destination-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    .destination-photo figcaption { padding: 6px 8px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+    .event-photo { margin: 10px 0 0; }
+    .event-photo img { aspect-ratio: 16 / 10; }
+    .strawberry-time { display: block; margin-bottom: 3px; color: var(--wood-dark); font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.5; }
+    .facility-dialog { position: fixed; width: min(96vw, 1100px); max-width: none; max-height: 94dvh; padding: 12px; border: 1px solid var(--border); border-radius: 16px; background: #FAF7F2; box-shadow: 0 20px 70px rgba(35,26,18,.35); }
+    .facility-dialog::backdrop { background: rgba(36,30,24,.78); }
+    .facility-dialog img { display: block; width: 100%; max-height: calc(94dvh - 66px); object-fit: contain; }
+    .facility-dialog-close { display: flex; min-height: 44px; align-items: center; justify-content: flex-end; margin: 0 0 6px; }
+    .facility-dialog-close button { min-width: 76px; min-height: 44px; border: 1px solid var(--border); border-radius: 10px; background: #fff; color: var(--ink); cursor: pointer; }
+    .map-link { display: inline-flex; min-height: 42px; align-items: center; justify-content: center; gap: 5px; padding: 6px 10px; border: 1px solid rgba(63,82,70,.32); border-radius: 11px; background: var(--forest-light); color: var(--forest); text-decoration: none; font-size: 12px; font-weight: 700; }
+    .map-link svg { width: 15px; height: 15px; }
+    .day-controls { display: flex; gap: 8px; }
+    .day-button {
+      min-height: 40px;
+      padding: 8px 13px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .day-button[aria-pressed="true"] { border-color: var(--forest); background: var(--forest); color: #fff; }
+    .itinerary { display: grid; gap: 10px; }
+    .day-panel[hidden] { display: none; }
+    .event {
+      position: relative;
+      display: grid;
+      grid-template-columns: 61px 1fr;
+      gap: 11px;
+      padding: 15px 14px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--card);
+      box-shadow: 0 3px 12px rgba(48,43,35,.035);
+    }
+    .event-time { padding-top: 2px; color: var(--wood-dark); font-size: 12px; font-weight: 800; line-height: 1.5; }
+    .event-content { min-width: 0; }
+    .event h3 { margin: 0; font-size: 15px; line-height: 1.5; }
+    .event-note { margin: 4px 0 0; color: #626761; font-size: 12px; }
+    .event-address { margin: 5px 0 0; color: var(--muted); font-size: 11px; overflow-wrap: anywhere; }
+    .event .map-link { margin-top: 9px; }
+    .strawberry { margin: 3px 0 0; padding: 15px; border: 1px solid #D9C7AE; border-radius: 17px; background: #F8F4ED; }
+    .strawberry-title { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 11px; }
+    .strawberry-title h3 { margin: 0; font-size: 15px; }
+    .vote-tag { flex: 0 0 auto; padding: 3px 8px; border-radius: 999px; background: #EDE3D5; color: var(--wood-dark); font-size: 10px; font-weight: 800; }
+    .berry-options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .berry-card { min-width: 0; padding: 11px 10px; border: 1px solid var(--border); border-radius: 13px; background: #fff; }
+    .berry-card h4 { margin: 0; font-size: 12px; line-height: 1.5; }
+    .berry-card p { min-height: 34px; margin: 4px 0 8px; color: var(--muted); font-size: 10px; overflow-wrap: anywhere; }
+    .berry-card .map-link { width: 100%; padding: 7px 5px; font-size: 10px; }
+    .checklist-card { padding: 17px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
+    .checklist-intro { margin: 4px 0 12px; color: var(--muted); font-size: 12px; }
+    .checklist { display: grid; gap: 2px; }
+    .check-item { display: flex; align-items: flex-start; gap: 11px; padding: 10px 2px; border-bottom: 1px solid #F0EDE8; cursor: pointer; }
+    .check-item:last-child { border-bottom: 0; }
+    .check-item input { width: 19px; height: 19px; flex: 0 0 auto; margin: 2px 0 0; accent-color: var(--forest); }
+    .check-item span { font-size: 13px; line-height: 1.6; }
+    .check-item input:checked + span { color: #92968F; text-decoration: line-through; }
+    .check-status { min-height: 20px; margin: 10px 0 0; color: var(--muted); font-size: 11px; }
+    .footer { margin: 25px 0 0; color: #858880; text-align: center; font-size: 11px; }
+    @media (min-width: 600px) {
+      .page { padding: 28px 20px 54px; }
+      .hero { padding: 34px 30px 27px; }
+      .quick-actions { margin-bottom: 30px; }
+      section { margin-top: 34px; }
+      .event { grid-template-columns: 76px 1fr; padding: 17px 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+    :root {
+      --bg: #FAF7F2;
+      --surface: #F3ECE1;
+      --card: #FFFFFF;
+      --ink: #3A322A;
+      --muted: #6E6256;
+      --wood: #7A5A3C;
+      --wood-dark: #64472D;
+      --forest: #6B7B6B;
+      --forest-light: #F3ECE1;
+      --border: #E6DDD0;
+      --shadow: 0 5px 18px rgba(95, 70, 47, .045);
+      --radius: 15px;
+      --body-size: 16px;
+    }
+    body {
+      position: relative;
+      background-color: var(--bg);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.025'/%3E%3C/svg%3E");
+      color: var(--ink);
+      font-size: var(--body-size);
+      line-height: 1.8;
+    }
+    .page { width: min(100%, 600px); padding-top: 14px; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #C47A53;
+      outline-offset: 3px;
+    }
+    .hero {
+      padding: 30px 23px 24px;
+      border: 1px solid #8D6B49;
+      border-radius: 15px 15px 9px 9px;
+      background: linear-gradient(145deg, rgba(122,90,60,.96), rgba(100,71,45,.97));
+      box-shadow: 0 7px 20px rgba(95,70,47,.08);
+    }
+    .hero-tag {
+      position: absolute;
+      z-index: 1;
+      top: 14px;
+      right: 16px;
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 1px solid rgba(244,221,196,.7);
+      border-radius: 50%;
+      color: #F5D9C4;
+      font-family: "Noto Serif TC", serif;
+      font-size: 13px;
+      letter-spacing: .12em;
+      writing-mode: vertical-rl;
+    }
+    .hero-vertical {
+      position: absolute;
+      z-index: 1;
+      top: 74px;
+      right: 22px;
+      color: rgba(255,244,230,.78);
+      font-family: "Noto Serif TC", serif;
+      font-size: 12px;
+      letter-spacing: .12em;
+      writing-mode: vertical-rl;
+    }
+    .hero h1, .hero-subtitle, .hero-date, .hero .countdown, .hero .family { max-width: calc(100% - 34px); }
+    .hero::before { position: absolute; inset: 0 auto auto 0; width: 100%; height: 8px; background: #C47A53; content: ""; }
+    .hero::after { right: -68px; bottom: -106px; border-color: rgba(250,247,242,.15); }
+    h1, h2, .lead-card h3, .event h3, .strawberry-title h3, .berry-card h4 {
+      font-family: "Noto Serif TC", serif;
+      letter-spacing: .06em;
+    }
+    h1 { letter-spacing: .09em; }
+    .hero-subtitle { font-size: 16px; }
+    .hero-date { color: #F1E5D6; font-size: 15px; font-variant-numeric: tabular-nums; }
+    .countdown-label, .countdown-value, .event-time, .fact-value { font-variant-numeric: tabular-nums; }
+    .countdown-label { font-size: 15px; }
+    .countdown-value { font-size: 17px; }
+    .family-label { font-size: 14px; }
+    .person { min-height: 40px; display: inline-flex; align-items: center; font-size: 15px; }
+    .quick-actions { background: rgba(250,247,242,.96); }
+    .quick-action { min-height: 58px; color: var(--wood-dark); font-size: 14px; border-color: var(--border); box-shadow: none; }
+    section { margin-top: 34px; }
+    .section-kicker { color: #986247; font-size: 12px; }
+    h2 { font-size: 22px; letter-spacing: .08em; }
+    .lead-card, .event, .checklist-card {
+      border-color: var(--border);
+      border-radius: 15px;
+      box-shadow: 0 4px 16px rgba(95,70,47,.04);
+    }
+    .lead-card { background: linear-gradient(135deg, #fff 0%, #F3ECE1 100%); }
+    .lead-card::before { width: 4px; background: #C47A53; }
+    .lead-label, .fact-value { color: var(--wood-dark); }
+    .lead-label { font-size: 14px; }
+    .lead-address, .fact-label, .event-note, .event-address, .facility-guide figcaption, .checklist-intro, .check-status {
+      font-size: 16px;
+      color: var(--muted);
+    }
+    .fact { background: #F3ECE1; }
+    .map-link {
+      min-height: 46px;
+      border: 1px solid #B6A58E;
+      border-radius: 12px;
+      background: #FCFAF6;
+      color: var(--wood-dark);
+      font-size: 15px;
+    }
+    .day-button {
+      min-height: 46px;
+      border-color: var(--border);
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .day-button[aria-pressed="true"] { border-color: var(--wood); background: var(--wood); }
+    .itinerary { gap: 13px; }
+    .event { padding: 17px 15px; animation: mist-in .4s ease-out both; }
+    .event-time { font-size: 15px; }
+    .event h3 { font-size: 18px; line-height: 1.6; }
+    .event-note { margin-top: 5px; }
+    .event-address { overflow-wrap: anywhere; }
+    .strawberry { border-color: #E6DDD0; border-radius: 15px; background: #F8F3EA; }
+    .vote-tag { background: #F2E3D8; color: #824C34; font-size: 12px; }
+    .berry-card { border-color: var(--border); border-radius: 12px; }
+    .berry-card h4 { font-size: 15px; }
+    .berry-card p { min-height: 54px; color: var(--muted); font-size: 14px; }
+    .berry-card .map-link { font-size: 14px; }
+    .check-item { min-height: 48px; }
+    .check-item span { font-size: 16px; }
+    .check-item input { width: 21px; height: 21px; }
+    .back-to-top {
+      position: fixed;
+      z-index: 10;
+      right: max(16px, calc((100vw - 600px) / 2 + 16px));
+      bottom: max(18px, env(safe-area-inset-bottom));
+      display: inline-flex;
+      min-width: 52px;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 0 13px;
+      border: 1px solid #8D6B49;
+      border-radius: 999px;
+      background: #7A5A3C;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(58,50,42,.18);
+      font-size: 14px;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity .25s ease, transform .25s ease;
+    }
+    .back-to-top.is-visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .back-to-top svg { width: 18px; height: 18px; }
+    .map-link svg, .quick-action svg { stroke-width: 1.5; }
+    .day-panel:not([hidden]) .event { animation: mist-in .4s ease-out both; }
+    @keyframes mist-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 390px) {
+      .quick-actions { gap: 5px; }
+      .quick-action { gap: 1px; padding-inline: 3px; font-size: 11px; }
+      .quick-action svg { width: 15px; height: 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .event, .day-panel:not([hidden]) .event { animation: none; }
+      .back-to-top { transition: none; }
+    }
+    .page { display: flex; flex-direction: column; }
+    .hero { order: 1; padding: 12px 14px 10px; border-radius: 14px; }
+    .hero::before { height: 5px; }
+    .hero-tag { top: 10px; right: 11px; width: 30px; height: 30px; font-size: 11px; }
+    .hero-vertical { display: none; }
+    .hero h1 { max-width: calc(100% - 25px); font-size: clamp(20px, 5.7vw, 28px); line-height: 1.25; letter-spacing: .035em; word-break: normal; }
+    .hero-subtitle { margin-top: 2px; font-size: 12px; line-height: 1.45; }
+    .hero-date { margin-top: 0; font-size: 10px; }
+    .hero .countdown { gap: 7px; margin-top: 5px; padding: 4px 8px; border-radius: 9px; }
+    .countdown-icon { width: 18px; height: 18px; }
+    .countdown-label { font-size: 11px; }
+    .countdown-value { font-size: 12px; }
+    .family { gap: 4px; margin-top: 5px; }
+    .family-label { font-size: 10px; }
+    .person { min-height: 30px; padding: 2px 8px; font-size: 12px; }
+    .hero .eyebrow { display: none; }
+    .hero h1, .hero-subtitle, .hero-date, .hero .countdown, .hero .family { max-width: 100%; }
+    .hero-date { font-size: 11px; letter-spacing: 0; white-space: nowrap; }
+    .quick-actions { order: 2; gap: 6px; margin: 7px -2px 10px; padding: 5px 2px; }
+    .quick-action { min-height: 52px; flex-direction: column; gap: 1px; border-radius: 11px; font-size: 12px; line-height: 1.35; }
+    .quick-action svg { width: 15px; height: 15px; }
+    main.page > section[aria-labelledby="highlight-heading"] { order: 3; margin-top: 8px; }
+    main.page > section[aria-labelledby="itinerary-heading"] { order: 4; margin-top: 12px; }
+    main.page > section#packing { order: 5; }
+    .footer { order: 6; }
+    .section-heading { margin-bottom: 9px; }
+    h2 { font-size: 20px; }
+    .day-controls {
+      position: sticky;
+      z-index: 6;
+      top: 66px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 0 -2px;
+      padding: 7px 2px;
+      border-bottom: 1px solid rgba(230,221,208,.9);
+      background: rgba(250,247,242,.96);
+      backdrop-filter: blur(10px);
+    }
+    .day-button { min-width: 0; min-height: 50px; padding: 7px 4px; border: 1px solid #C8B8A4; border-radius: 12px; color: var(--wood-dark); font-size: 13px; font-weight: 700; white-space: nowrap; }
+    .day-button[aria-pressed="true"] { border-color: var(--wood); background: var(--wood); color: white; box-shadow: 0 3px 10px rgba(122,90,60,.18); }
+    .itinerary { gap: 9px; }
+    .event { grid-template-columns: 58px minmax(0, 1fr); gap: 9px; padding: 13px 12px; border-radius: 13px; }
+    .event-time { font-size: 14px; line-height: 1.5; white-space: nowrap; }
+    .event-content { min-width: 0; }
+    .event h3 { font-size: 17px; line-height: 1.5; letter-spacing: .02em; word-break: normal; overflow-wrap: break-word; }
+    .event-note, .event-address { font-size: 14px; line-height: 1.65; word-break: normal; overflow-wrap: break-word; }
+    .event-address { font-size: 13px; }
+    .family { flex-wrap: wrap; overflow: visible; }
+    .family-label { display: none; flex-basis: 100%; white-space: nowrap; }
+    .person { flex: 0 0 auto; }
+    .countdown > div { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+    .countdown-label { flex: 0 0 auto; font-size: 10px; }
+    .event .map-link { margin-top: 7px; }
+    .map-link { min-height: 44px; gap: 4px; padding: 6px 9px; font-size: 13px; }
+    .destination-gallery { gap: 6px; margin: 8px 0; }
+    .destination-photo figcaption { font-size: 11px; }
+    .lead-card { padding: 16px 14px 14px; }
+    .highlight-summary { min-height: 50px; padding: 7px 9px; }
+    .highlight-summary h2 { font-size: 18px; }
+    .highlight-toggle { font-size: 12px; }
+    .lead-card h3 { font-size: 19px; }
+    .lead-address { font-size: 14px; }
+    .facts { gap: 6px; margin: 10px 0; }
+    .fact { padding: 7px 8px; }
+    .fact-label { font-size: 11px; }
+    .fact-value { font-size: 13px; }
+    .facility-guide { margin-top: 9px; }
+    .strawberry {
+      display: grid;
+      grid-template-columns: 58px minmax(0, 1fr);
+      gap: 9px;
+      margin: 0;
+      padding: 13px 12px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      background: #fff;
+      box-shadow: 0 4px 16px rgba(95,70,47,.04);
+      animation: mist-in .4s ease-out both;
+    }
+    .strawberry > .strawberry-time { margin: 2px 0 0; font-size: 14px; line-height: 1.5; white-space: nowrap; }
+    .strawberry-content { min-width: 0; }
+    .strawberry-title { align-items: center; margin-bottom: 8px; }
+    .strawberry-title h3 { font-size: 17px; line-height: 1.5; letter-spacing: .02em; }
+    .strawberry .vote-tag { font-size: 11px; }
+    .berry-options { grid-template-columns: 1fr; gap: 8px; }
+    .berry-card { display: grid; grid-template-columns: minmax(0, 1fr) 38%; align-items: start; column-gap: 8px; padding: 9px; }
+    .berry-card h4 { grid-column: 1; font-size: 15px; line-height: 1.5; word-break: normal; }
+    .berry-card > p { grid-column: 1; min-height: 0; margin: 3px 0 0; font-size: 12px; line-height: 1.5; word-break: normal; }
+    .berry-card .destination-photo { grid-column: 2; grid-row: 1 / span 3; }
+    .berry-card .destination-photo img { aspect-ratio: 4 / 3; }
+    .berry-card .destination-photo figcaption { padding: 4px; font-size: 10px; }
+    .berry-card .map-link { grid-column: 1; width: 100%; min-height: 42px; margin-top: 7px; font-size: 12px; }
+    .event.is-current, .strawberry.is-current {
+      position: relative;
+      border-color: #C47A53;
+      background: #FFF9F2;
+      box-shadow: 0 0 0 2px rgba(196,122,83,.15), 0 5px 18px rgba(151,91,55,.09);
+    }
+    .event.is-current::before, .strawberry.is-current::before {
+      position: absolute;
+      top: 12px;
+      left: -5px;
+      width: 8px;
+      height: 8px;
+      border: 2px solid #FFF9F2;
+      border-radius: 50%;
+      background: #C47A53;
+      box-shadow: 0 0 0 3px rgba(196,122,83,.22);
+      content: "";
+      animation: warm-pulse 1.8s ease-out infinite;
+    }
+    .current-marker { display: inline-flex; align-items: center; gap: 5px; margin-bottom: 4px; color: #94583D; font-size: 12px; font-weight: 800; }
+    .current-marker::before { width: 7px; height: 7px; border-radius: 50%; background: #C47A53; content: ""; }
+    @keyframes warm-pulse { 50% { box-shadow: 0 0 0 6px rgba(196,122,83,.08); } }
+    @media (max-width: 360px) {
+      .page { padding-right: 12px; padding-left: 12px; }
+      .event, .strawberry { grid-template-columns: 52px minmax(0, 1fr); gap: 7px; padding-right: 10px; padding-left: 10px; }
+      .event h3, .strawberry-title h3 { font-size: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .event.is-current::before, .strawberry.is-current::before { animation: none; }
+    }
+    .fireworks-canvas {
+      position: fixed;
+      z-index: 20;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .fireworks-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      color: inherit;
+      background: transparent;
+      font: inherit;
+      letter-spacing: inherit;
+      line-height: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+    .fireworks-trigger:focus-visible { outline: 3px solid #F5D9C4; outline-offset: 4px; }
+    /* 導航按鈕固定在標題與內文右側，不另佔一行 */
+    .map-link { flex: 0 0 auto; white-space: nowrap; }
+    .event-content { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 8px; align-content: start; }
+    .event-content > * { grid-column: 1 / -1; }
+    .event-content > h3, .event-content > .event-note, .event-content > .current-marker { grid-column: 1; }
+    .event-content > .current-marker { justify-self: start; }
+    .event-content > .map-link { grid-column: 2; grid-row: 1 / span 2; align-self: start; margin-top: 0; }
+    .lead-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .lead-header > div { min-width: 0; }
+    .strawberry-content { display: contents; }
+    .strawberry-content > .current-marker { grid-column: 2; justify-self: start; }
+    .strawberry-title { grid-column: 2; margin-bottom: 0; }
+    .berry-options { grid-column: 1 / -1; }
+    .berry-card { grid-template-columns: 76px minmax(0, 1fr) auto; grid-template-rows: auto 1fr; column-gap: 8px; }
+    .berry-card .destination-photo { grid-column: 1; grid-row: 1 / span 2; }
+    .berry-card .destination-photo img { aspect-ratio: 4 / 3; }
+    .berry-card h4, .berry-card > p { grid-column: 2; }
+    .berry-card .map-link { grid-column: 3; grid-row: 1 / span 2; align-self: start; width: auto; min-height: 44px; margin-top: 0; padding: 6px 9px; }
+    .highlight-links button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 7px; padding: 7px 11px; border: 1px solid var(--border); border-radius: 11px; background: #fff; color: var(--wood-dark); font-size: 13px; font-weight: 700; cursor: pointer; }
+    .parking-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
+    .event .parking-row .map-link { margin-top: 0; }
+    .parking-label { display: block; color: var(--muted); font-size: 12px; line-height: 1.5; }
+    .parking-name { font-size: 14px; line-height: 1.5; }
+    .menu-dialog { overflow: auto; overscroll-behavior: contain; }
+    .menu-dialog .facility-dialog-close { position: sticky; z-index: 1; top: 0; left: 0; }
+    .menu-dialog img { height: auto; max-height: none; }
+    .menu-dialog img + img { margin-top: 10px; }
+    @media (max-width: 760px) { .menu-dialog img { width: 760px; max-width: none; } }
+    /* 目前行程：整張卡片換底色 */
+    .event, .strawberry { transition: background-color .4s ease, border-color .4s ease; }
+    .event.is-current, .strawberry.is-current {
+      border-color: #C47A53;
+      background: #FFE4C4;
+      box-shadow: 0 0 0 2px rgba(196,122,83,.35), 0 6px 20px rgba(151,91,55,.16);
+    }
+    .is-current .event-note, .is-current .event-address, .is-current .parking-label { color: #5C4B3C; }
+    .current-marker { padding: 2px 10px; border-radius: 999px; background: #A14F2A; color: #fff; }
+    .current-marker::before { background: #FFE4C4; }
+    /* 跟著游標跑的家庭小車 */
+    .family-cars { position: fixed; z-index: 15; inset: 0; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .35s ease; }
+    .family-cars.is-visible { opacity: 1; }
+    .family-cars.is-visible.is-idle { opacity: .45; }
+    .family-car { position: absolute; top: 0; left: 0; width: 104px; margin: -32px 0 0 -52px; will-change: transform; }
+    .family-car svg { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 3px 3px rgba(58,50,42,.25)); }
+    .family-car text { font: 800 12px "Noto Sans TC", sans-serif; fill: #fff; text-anchor: middle; }
+    .family-car.faces-left svg { transform: scaleX(-1); }
+    .family-cars:not(.is-idle) .passenger { animation: car-bounce .36s ease-in-out infinite alternate; }
+    .family-cars:not(.is-idle) .passenger:nth-child(even) { animation-delay: -.18s; }
+    @keyframes car-bounce { to { transform: translateY(-2.5px); } }
+  </style>
+</head>
+<body>
+  <canvas class="fireworks-canvas" id="fireworks-canvas" aria-hidden="true"></canvas>
+  <main class="page">
+    <header class="hero">
+      <span class="hero-tag" aria-hidden="true">煙火</span>
+      <span class="hero-vertical" aria-hidden="true">山林・暖湯・相聚</span>
+      <p class="eyebrow">TAN FAMILY HOT SPRING GETAWAY · 2027</p>
+      <h1><button class="fireworks-trigger" id="fireworks-trigger" type="button" aria-label="2027譚家跨年溫泉家庭旅遊，點擊施放煙火">2027譚家跨年溫泉家庭旅遊</button></h1>
+      <p class="hero-subtitle">苗栗泰安 · 溫泉與美食小旅行</p>
+      <p class="hero-date">2027/01/03（日）– 2027/01/04（一）</p>
+      <div class="countdown">
+        <i data-lucide="timer" class="countdown-icon" aria-hidden="true"></i>
+        <div>
+          <div class="countdown-label">距離出發</div>
+          <div class="countdown-value" id="countdown">計算中…</div>
+        </div>
+      </div>
+      <div class="family" aria-label="家庭成員，共八人">
+        <span class="family-label">一起出發的 8 位家人</span>
+        <span class="person">阿祖</span><span class="person">爸爸</span>
+        <span class="person">媽媽</span><span class="person">阿珣</span>
+        <span class="person">阿琛</span><span class="person">洋洋</span>
+        <span class="person">拉拉</span><span class="person">萬萬</span>
+      </div>
+    </header>
+
+    <nav class="quick-actions" aria-label="快速操作">
+      <a class="quick-action" href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=1000518&PID=" target="_blank" rel="noopener noreferrer">
+        <i data-lucide="cloud-sun" aria-hidden="true"></i><span>苗栗天氣</span>
+      </a>
+      <a class="quick-action" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%B3%B0%E5%AE%89%E8%A7%80%E6%AD%A2%E6%BA%AB%E6%B3%89%E6%9C%83%E9%A4%A8" target="_blank" rel="noopener noreferrer">
+        <i data-lucide="navigation" aria-hidden="true"></i><span>泰安導航</span>
+      </a>
+      <a class="quick-action" href="#packing">
+        <i data-lucide="list-checks" aria-hidden="true"></i><span>行李清單</span>
+      </a>
+    </nav>
+
+    <section aria-labelledby="highlight-heading">
+      <details class="highlight-details" open>
+        <summary class="highlight-summary">
+          <div class="section-heading">
+            <div><span class="section-kicker">THE HIGHLIGHT</span><h2 id="highlight-heading">本次旅程重點</h2></div>
+          </div>
+          <span class="highlight-toggle">收合</span>
+        </summary>
+      <article class="lead-card">
+        <span class="lead-label"><i data-lucide="trees" ></i> 苗栗・泰安</span>
+        <div class="lead-header">
+          <div>
+            <h3>泰安觀止溫泉會館</h3>
+            <p class="lead-address">山林裡的溫泉時光，大家一起慢下來。</p>
+          </div>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B3%B0%E5%AE%89%E8%A7%80%E6%AD%A2%E6%BA%AB%E6%B3%89%E6%9C%83%E9%A4%A8" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航
+        </a>
+        </div>
+        <div class="destination-gallery" aria-label="泰安觀止景點照片">
+          <figure class="destination-photo"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjiHGcYB3eieBEcsxpxDKUA2BfQk4ZU4vQ2qIJ9LB_IK6YEA7WdZU8mELk4fr0iAEIs6rgdYE41T4Gbpw139m4Oy98doAy1NiUx4dPqRXCA1KVnmgkdzT1C8SRUwvOUJJUDTfMPEw=w425-h240-k-no" alt="泰安觀止 Google 地圖照片" loading="lazy"><figcaption>泰安觀止｜Google 地圖照片</figcaption></figure>
+          <figure class="destination-photo"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WgHlkH3DBDCfOlC1Mm5dKFS1Ztl1XYEAveeq22ZpUBKRxjsZ1apwbRtuAuv9Q0brmqKfgDSV0P1xFAjt2Zd0SrpuXBdUuGYqSJuNTer-9bKj9hznj3DceHGI9wQ0ZNad4z6vbLPl1l_scI=w390-h285-p-k-no" alt="泰安觀止 Google 地圖照片" loading="lazy"><figcaption>泰安觀止｜Google 地圖照片</figcaption></figure>
+        </div>
+        <div class="facts">
+          <div class="fact"><span class="fact-label">入住 Check-in</span><span class="fact-value">16:00</span></div>
+          <div class="fact"><span class="fact-label">退房 Check-out</span><span class="fact-value">11:00</span></div>
+          <div class="fact"><span class="fact-label">館內晚餐自助餐</span><span class="fact-value">17:30–19:00</span></div>
+          <div class="fact"><span class="fact-label">抵達會館</span><span class="fact-value">13:00 可先使用飯店設施</span></div>
+        </div>
+        <figure class="facility-guide">
+          <button class="facility-image-button" type="button" id="facility-image-button" aria-label="放大檢視泰安觀止設施介紹圖">
+            <img src="./設施(1225更新).jpg" alt="泰安觀止休閒設施一覽表，包含館內休憩設施、戶外休憩區、溫泉與泳裝區資訊" width="1448" height="1086">
+          </button>
+          <figcaption>泰安觀止設施開放時間｜使用提醒</figcaption>
+        </figure>
+        <dialog class="facility-dialog" id="facility-dialog" aria-label="泰安觀止設施介紹圖放大檢視">
+          <form class="facility-dialog-close" method="dialog"><button type="submit">關閉</button></form>
+          <img src="./設施(1225更新).jpg" alt="泰安觀止休閒設施一覽表放大圖">
+        </dialog>
+        <div class="highlight-links">
+          <a href="https://www.papawaqa.com.tw/" target="_blank" rel="noopener noreferrer"><i data-lucide="external-link" aria-hidden="true"></i>泰安觀止官網</a>
+        </div>
+      </article>
+      </details>
+    </section>
+
+    <section aria-labelledby="itinerary-heading">
+      <div class="section-heading">
+        <div><span class="section-kicker">TWO-DAY ITINERARY</span><h2 id="itinerary-heading">時間軸行程</h2></div>
+      </div>
+      <div class="day-controls" role="group" aria-label="選擇行程日期">
+        <button class="day-button" type="button" data-day="day1" aria-pressed="true">Day 1（1/3 日）</button>
+        <button class="day-button" type="button" data-day="day2" aria-pressed="false">Day 2（1/4 一）</button>
+      </div>
+
+      <div class="itinerary" style="margin-top:11px">
+        <div class="day-panel" id="day1">
+          <article class="event">
+            <div class="event-time">08:30</div>
+            <div class="event-content"><h3>和運租車 大安店</h3><p class="event-note">取車出發</p></div>
+          </article>
+          <article class="event">
+            <div class="event-time">10:00</div>
+            <div class="event-content"><h3>桃園接洋洋</h3><p class="event-note">會合，接送</p><p class="event-address"></p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=7-ELEVEN%20%E9%9B%BB%E7%A0%94%E6%89%80%E9%96%80%E5%B8%82" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a></div>
+          </article>
+          <article class="event">
+            <div class="event-time">11:20</div>
+            <div class="event-content"><h3>棗莊古藝庭園膳坊  集合</h3><p class="event-note">大家餐廳會面、午餐</p><figure class="destination-photo event-photo"><img src="https://www.tzao-juang.com.tw/archive/about/item/%E9%97%9C%E6%96%BC%E6%A3%97%E8%8E%8A/jochun-eater25.jpg" alt="棗莊古藝庭園膳坊官方網站餐點照片" loading="lazy"><figcaption>棗莊古藝庭園膳坊｜官方網站照片</figcaption></figure><p class="event-address">363苗栗縣公館鄉福星村43之6號</p><a class="map-link" href="https://maps.app.goo.gl/vz9GbL2YKm62nDfx8" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a><div class="highlight-links"><a href="https://www.tzao-juang.com.tw/product/%E7%B2%BE%E7%B7%BB%E5%90%88%E8%8F%9C" target="_blank" rel="noopener noreferrer"><i data-lucide="utensils" aria-hidden="true"></i>查看官網菜單（精緻合菜）</a></div><div class="parking-row"><div><span class="parking-label">停車(免費)</span><strong class="parking-name">棗莊第一停車場</strong></div><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%A3%97%E8%8E%8A%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a></div></div>
+          </article>
+          <article class="event">
+            <div class="event-time">13:00</div>
+            <div class="event-content"><h3>抵達泰安觀止</h3><p class="event-note">抵達會館後寄放行李。阿萬在車上午睡，大人可先入館，開始使用飯店設施。</p><figure class="destination-photo event-photo"><img src="https://www.papawaqa.com.tw/main/uploads/landing_page/main_intro/1.jpeg" alt="泰安觀止官方照片：晨光倒映觀止湯池" loading="lazy"><figcaption>泰安觀止｜晨光倒映觀止湯池（官網照片）</figcaption></figure><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B3%B0%E5%AE%89%E8%A7%80%E6%AD%A2%E6%BA%AB%E6%B3%89%E6%9C%83%E9%A4%A8" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a></div>
+          </article>
+          <article class="event">
+            <div class="event-time">16:00</div>
+            <div class="event-content"><h3>Check-in</h3><p class="event-note">辦理入住、進房泡湯</p><figure class="destination-photo event-photo"><img src="https://www.papawaqa.com.tw/main/uploads/landing_page/rooms/2.jpg" alt="泰安觀止官方照片：房內湯池獨享天地" loading="lazy"><figcaption>泰安觀止｜房內湯池（官網照片）</figcaption></figure></div>
+          </article>
+          <article class="event">
+            <div class="event-time">17:30<br>–19:00</div>
+            <div class="event-content"><h3>晚餐自助餐</h3><p class="event-note">館內用餐，素食另有4道素餐+自助餐點標記素食，可享用</p></div>
+          </article>
+        </div>
+
+        <div class="day-panel" id="day2" hidden>
+          <article class="event">
+            <div class="event-time">11:00</div>
+            <div class="event-content"><h3>退房</h3><p class="event-note">整理行李、辦理退房</p></div>
+          </article>
+          <article class="event">
+            <div class="event-time">12:00</div>
+            <div class="event-content"><h3>鄉村客棧</h3><p class="event-note">午餐時間</p><figure class="destination-photo event-photo"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7Lge7OmdSlkdEgO3uE0P6HBM8j6kZkAJlQphCqhzVTPzM96_OlVFbNI4wKVRr9DqZezaHxj2DHjZMyHlTwMqyq8C7oQbqZbxbOpVobs10JZqAXPSHTW3vonpzmR4KRQp6LbHm=w408-h271-k-no" alt="大湖鄉村客棧 Google 地圖照片" loading="lazy"><figcaption>鄉村客棧｜Google 地圖照片</figcaption></figure><p class="event-address">364苗栗縣大湖鄉富興村1-3號</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%84%89%E6%9D%91%E5%AE%A2%E6%A3%A7%20%E8%8B%97%E6%A0%97%E7%B8%A3%E5%A4%A7%E6%B9%96%E9%84%89" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a><div class="highlight-links"><button type="button" id="menu-button"><i data-lucide="utensils" aria-hidden="true"></i>查看菜單（單點／合菜）</button></div><div class="parking-row"><div><span class="parking-label">停車（免費）</span><strong class="parking-name">大湖酒莊第一停車場</strong></div><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E6%B9%96%E9%85%92%E8%8E%8A%E7%AC%AC%E4%B8%80%E5%81%9C%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a></div></div>
+          </article>
+          <div class="strawberry">
+            <span class="strawberry-time">13:30</span>
+            <div class="strawberry-content">
+              <div class="strawberry-title"><h3>採草莓（二選一）</h3><span class="vote-tag">現場投票</span></div>
+              <div class="berry-options">
+                <article class="berry-card"><h4>候選一：大湖阿雪草莓園</h4><p>364苗栗縣大湖鄉富興村15之1號</p><figure class="destination-photo"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhvGeZw8IHA_9Qjo5Tbq5qzk8w7DoLv7-jTbM9oielE6n6Y5ETgqkp0H0LUfK4NOLC1hbVPGnH5-6h_RKNDjQ-eTlTR0cojqDPB5l7Xz6fUj_x0oixDKicvkSnzOgfuTjP9eXFtvA=w408-h544-k-no" alt="大湖阿雪草莓園 Google 地圖照片" loading="lazy"><figcaption>阿雪草莓園｜Google 地圖照片</figcaption></figure><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E6%B9%96%E9%98%BF%E9%9B%AA%E8%8D%89%E8%8E%93%E5%9C%92%28%E7%AC%AC%E4%BA%8C%E9%AB%98%E6%9E%B6%E5%9C%92%E5%8D%80%29" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>導航阿雪草莓園</a></article>
+                <article class="berry-card"><h4>候選二：阿松草莓園</h4><p>364苗栗縣大湖鄉富興村29-18號</p><figure class="destination-photo"><img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WhWiT36K5w4AWsVx7OPn01ev1_KrYsnf0Lut8BTCUNjSr7kWScSxzesAXcwH1409qra8EiGHrYExX23H-aZtwnuX4_h548e60gRpypSG94TlpSlNPOmCVVZi-dmgNbCGv87Tfnd=w426-h240-k-no" alt="阿松草莓園 Google 地圖照片" loading="lazy"><figcaption>阿松草莓園｜Google 地圖照片</figcaption></figure><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%98%BF%E6%9D%BE%E8%8D%89%E8%8E%93%E5%9C%92%20%E8%8B%97%E6%A0%97%E7%B8%A3%E5%A4%A7%E6%B9%96%E9%84%89" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>導航阿松草莓園</a></article>
+              </div>
+            </div>
+          </div>
+          <article class="event">
+            <div class="event-time">14:30</div>
+            <div class="event-content"><h3>返程</h3><p class="event-note">跟爸媽阿祖說拜拜!姊坐爸媽車回台中（彈性預留車程）</p></div>
+          </article>
+          <article class="event">
+            <div class="event-time">15:30</div>
+            <div class="event-content"><h3>載洋洋回桃園</h3><p class="event-note">探訪親友:去三叔叔/小叔叔家問好</p><p class="event-address"></p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=7-ELEVEN%20%E9%9B%BB%E7%A0%94%E6%89%80%E9%96%80%E5%B8%82" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a></div>
+          </article>
+          <article class="event">
+            <div class="event-time">16:00</div>
+            <div class="event-content"><h3>返回台北</h3><p class="event-note">回台北下行李</p><p class="event-address"></p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E7%A7%81%E7%AB%8B%E6%96%B0%E6%B0%91%E9%AB%98%E7%B4%9A%E4%B8%AD%E5%AD%B8" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a></div>
+          </article>
+          <article class="event">
+            <div class="event-time">19:30前</div>
+            <div class="event-content"><h3>還車</h3><p class="event-note">和運租車 大安店</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%92%8C%E9%81%8B%E7%A7%9F%E8%BB%8A%20%E5%A4%A7%E5%AE%89%E5%BA%97" target="_blank" rel="noopener noreferrer"><i data-lucide="map-pin" aria-hidden="true"></i>Google 地圖導航</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="packing" aria-labelledby="packing-heading">
+      <div class="section-heading">
+        <div><span class="section-kicker">BEFORE YOU GO</span><h2 id="packing-heading">行前與隨身清單</h2></div>
+      </div>
+      <div class="checklist-card">
+        <div class="checklist" id="checklist">
+          <label class="check-item"><input type="checkbox" data-item="swim"><span>泳衣／泳帽(大眾池)</span></label>
+          <label class="check-item"><input type="checkbox" data-item="toothbrush"><span>牙刷／牙膏</span></label>
+          <label class="check-item"><input type="checkbox" data-item="slippers"><span>防滑拖鞋</span></label>
+          <label class="check-item"><input type="checkbox" data-item="warm-clothes"><span>保暖衣物（平均10~18度，很冷，請帶足！）</span></label>
+          <label class="check-item"><input type="checkbox" data-item="towels"><span>浴巾／毛巾</span></label>
+          <label class="check-item"><input type="checkbox" data-item="wanwan"><span>個人保養品／乳液</span></label>
+          <label class="check-item"><input type="checkbox" data-item="medicine"><span>個人藥品／健保卡</span></label>
+          <label class="check-item"><input type="checkbox" data-item="strawberry"><span>備用衣物</span></label>
+        </div>
+        <p class="check-status" id="check-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+    <p class="footer">祝一家人旅途平安、泡湯暖心、草莓滿載 🍓</p>
+    <p class="footer">Copyright © 2027 Millie Tan. All rights reserved.</p>
+  </main>
+  <dialog class="facility-dialog menu-dialog" id="menu-dialog" aria-label="鄉村客棧菜單">
+    <form class="facility-dialog-close" method="dialog"><button type="submit">關閉</button></form>
+    <img src="./d2%20menu1.png" alt="鄉村客棧單點菜單：豬肉、海鮮、牛肉、蔬食、湯品與招牌脆皮烤雞價格" width="1038" height="710" loading="lazy">
+    <img src="./d2%20menu2.png" alt="鄉村客棧合菜菜單：3000、4000、5000、6000 元四種組合" width="1012" height="655" loading="lazy">
+  </dialog>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="回到最上方">
+    <i data-lucide="arrow-up" aria-hidden="true"></i><span>回頂端</span>
+  </button>
+  <script>
+    "use strict";
+    const fireworksCanvas = document.getElementById("fireworks-canvas");
+    const fireworksContext = fireworksCanvas.getContext("2d");
+    const fireworksTrigger = document.getElementById("fireworks-trigger");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const particles = [];
+    let fireworksUntil = 0;
+    let nextFireworkAt = 0;
+    let fireworksFrame = 0;
+    let finaleStarted = false;
+    let canvasWidth = 0;
+    let canvasHeight = 0;
+
+    function resizeFireworksCanvas() {
+      const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+      canvasWidth = window.innerWidth;
+      canvasHeight = window.innerHeight;
+      fireworksCanvas.width = Math.round(canvasWidth * pixelRatio);
+      fireworksCanvas.height = Math.round(canvasHeight * pixelRatio);
+      fireworksContext.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+    }
+
+    function createFirework(now) {
+      const x = canvasWidth * (0.12 + Math.random() * 0.76);
+      const y = canvasHeight * (0.12 + Math.random() * 0.52);
+      const hue = Math.floor(Math.random() * 360);
+      const count = 36 + Math.floor(Math.random() * 16);
+      for (let index = 0; index < count; index += 1) {
+        const angle = (Math.PI * 2 * index) / count;
+        const speed = 1.2 + Math.random() * 3.2;
+        particles.push({
+          x, y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          age: 0,
+          lifetime: 500 + Math.random() * 350,
+          hue,
+          size: 1.4 + Math.random() * 1.5,
+          lastTime: now
+        });
+      }
+    }
+
+    function createYearFinale(now) {
+      const textCanvas = document.createElement("canvas");
+      textCanvas.width = 1000;
+      textCanvas.height = 280;
+      const textContext = textCanvas.getContext("2d");
+      textContext.font = "bold 220px sans-serif";
+      textContext.textAlign = "center";
+      textContext.textBaseline = "middle";
+      textContext.fillStyle = "#fff";
+      textContext.fillText("2027", 500, 140);
+
+      const textWidth = textContext.measureText("2027").width;
+      const scale = Math.min(canvasWidth * 0.92 / textWidth, canvasHeight * 0.42 / 220);
+      const offsetX = canvasWidth / 2 - 500 * scale;
+      const offsetY = canvasHeight * 0.42 - 140 * scale;
+      const pixels = textContext.getImageData(0, 0, 1000, 280).data;
+      for (let y = 0; y < 280; y += 7) {
+        for (let x = 0; x < 1000; x += 7) {
+          if (pixels[(y * 1000 + x) * 4 + 3] < 128) continue;
+          const targetX = offsetX + x * scale;
+          const targetY = offsetY + y * scale;
+          particles.push({
+            x: targetX + (Math.random() - 0.5) * 70,
+            y: targetY + (Math.random() - 0.5) * 70,
+            targetX,
+            targetY,
+            age: 0,
+            lifetime: 2000,
+            hue: 36 + Math.random() * 18,
+            size: 1.5 + Math.random() * 1.2,
+            lastTime: now,
+            finale: true
+          });
+        }
+      }
+    }
+
+    function drawFireworks(now) {
+      fireworksContext.clearRect(0, 0, canvasWidth, canvasHeight);
+      if (now >= nextFireworkAt && now < fireworksUntil) {
+        createFirework(now);
+        nextFireworkAt = now + 380 + Math.random() * 240;
+      }
+      if (now >= fireworksUntil && !finaleStarted) {
+        finaleStarted = true;
+        createYearFinale(now);
+      }
+
+      for (let index = particles.length - 1; index >= 0; index -= 1) {
+        const particle = particles[index];
+        const delta = Math.min((now - particle.lastTime) / 16.67, 2);
+        particle.lastTime = now;
+        particle.age += delta * 16.67;
+        if (particle.age >= particle.lifetime) {
+          particles.splice(index, 1);
+          continue;
+        }
+        if (particle.finale) {
+          const reveal = Math.min(particle.age / 500, 1);
+          particle.x += (particle.targetX - particle.x) * reveal;
+          particle.y += (particle.targetY - particle.y) * reveal;
+          fireworksContext.globalAlpha = Math.min(particle.age / 250, 1)
+            * Math.min((particle.lifetime - particle.age) / 500, 1);
+        } else {
+          particle.x += particle.vx * delta;
+          particle.y += particle.vy * delta;
+          particle.vy += 0.035 * delta;
+          fireworksContext.globalAlpha = 1 - particle.age / particle.lifetime;
+        }
+        fireworksContext.fillStyle = `hsl(${particle.hue} 100% 68%)`;
+        fireworksContext.beginPath();
+        fireworksContext.arc(particle.x, particle.y, particle.size, 0, Math.PI * 2);
+        fireworksContext.fill();
+      }
+      fireworksContext.globalAlpha = 1;
+
+      if (now < fireworksUntil || particles.length > 0) {
+        fireworksFrame = window.requestAnimationFrame(drawFireworks);
+      } else {
+        fireworksFrame = 0;
+        fireworksContext.clearRect(0, 0, canvasWidth, canvasHeight);
+      }
+    }
+
+    function launchFireworks() {
+      fireworksUntil = performance.now() + 5000;
+      nextFireworkAt = 0;
+      finaleStarted = false;
+      particles.length = 0;
+      if (!fireworksFrame) fireworksFrame = window.requestAnimationFrame(drawFireworks);
+    }
+
+    window.addEventListener("resize", resizeFireworksCanvas);
+    fireworksTrigger.addEventListener("click", launchFireworks);
+    resizeFireworksCanvas();
+    if (!reducedMotion.matches) launchFireworks();
+
+    const tripStart = new Date(2027, 0, 3, 8, 30, 0);
+    const countdownEl = document.getElementById("countdown");
+
+    function updateCountdown() {
+      const remaining = tripStart.getTime() - Date.now();
+      if (remaining <= 0) {
+        countdownEl.textContent = Date.now() < new Date(2027, 0, 4, 19, 30).getTime()
+          ? "旅程進行中，祝旅途愉快！"
+          : "旅程已圓滿，回憶暖暖的。";
+        return;
+      }
+      const seconds = Math.floor(remaining / 1000);
+      const days = Math.floor(seconds / 86400);
+      const hours = Math.floor((seconds % 86400) / 3600);
+      const minutes = Math.floor((seconds % 3600) / 60);
+      const secs = seconds % 60;
+      countdownEl.textContent = `${days} 天 ${String(hours).padStart(2, "0")}:${String(minutes).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    }
+    updateCountdown();
+    window.setInterval(updateCountdown, 1000);
+
+    const dayButtons = [...document.querySelectorAll(".day-button")];
+    const dayPanels = [...document.querySelectorAll(".day-panel")];
+    const itinerarySection = document.querySelector('section[aria-labelledby="itinerary-heading"]');
+    let selectedDay = "day1";
+
+    // 預覽用：網址加上 ?now=2027-01-03T12:00 可模擬該時間的行程標示
+    const previewNow = new URLSearchParams(window.location.search).get("now")
+      ?.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/);
+
+    function taipeiNow() {
+      if (previewNow) {
+        const [, year, month, day, hour, minute] = previewNow;
+        return { year, month, day, hour, minute };
+      }
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Taipei",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hourCycle: "h23"
+      }).formatToParts(new Date());
+      return Object.fromEntries(parts.filter(part => part.type !== "literal").map(part => [part.type, part.value]));
+    }
+
+    function updateCurrentEvent(day = selectedDay) {
+      document.querySelectorAll(`#${day} .event.is-current, #${day} .strawberry.is-current`).forEach(card => {
+        card.classList.remove("is-current");
+        card.querySelector(".current-marker")?.remove();
+      });
+      const now = taipeiNow();
+      const today = `${now.year}-${now.month}-${now.day}`;
+      const dateForDay = day === "day1" ? "2027-01-03" : "2027-01-04";
+      if (today !== dateForDay) return;
+
+      const currentMinutes = Number(now.hour) * 60 + Number(now.minute);
+      const cards = [...document.querySelectorAll(`#${day} > .event, #${day} > .strawberry`)];
+      const timedCards = cards.map(card => {
+        const timeText = card.querySelector(".event-time, .strawberry-time")?.textContent || "";
+        const times = [...timeText.matchAll(/(\d{1,2}):(\d{2})/g)]
+          .map(match => Number(match[1]) * 60 + Number(match[2]));
+        return { card, start: times[0] ?? Infinity, end: times[1] ?? null };
+      }).sort((a, b) => a.start - b.start);
+      const upcoming = timedCards.find(item => item.start > currentMinutes);
+      const active = timedCards.filter(item => item.start <= currentMinutes).at(-1) || timedCards[0];
+      const rangeOngoing = active?.end !== null && active?.end > currentMinutes;
+      if (!active || (!upcoming && active.end !== null && !rangeOngoing)) return;
+      active.card.classList.add("is-current");
+      const marker = document.createElement("span");
+      marker.className = "current-marker";
+      marker.textContent = active.start > currentMinutes
+        ? "即將開始"
+        : upcoming || rangeOngoing ? "目前時段" : "今日最後一站";
+      active.card.querySelector(".event-content, .strawberry-content").prepend(marker);
+    }
+
+    function setDay(day, scrollToItinerary = false) {
+      selectedDay = day;
+      dayPanels.forEach(panel => { panel.hidden = panel.id !== day; });
+      dayButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.day === day)));
+      updateCurrentEvent(day);
+      if (scrollToItinerary) itinerarySection.scrollIntoView({ block: "start" });
+    }
+    dayButtons.forEach(button => button.addEventListener("click", () => setDay(button.dataset.day, true)));
+    function tripDay() {
+      const now = taipeiNow();
+      return `${now.year}-${now.month}-${now.day}` >= "2027-01-04" ? "day2" : "day1";
+    }
+    let currentTripDay = tripDay();
+    setDay(currentTripDay);
+
+    function refreshItinerary() {
+      const day = tripDay();
+      if (day !== currentTripDay) {
+        currentTripDay = day;
+        setDay(day);
+      } else {
+        updateCurrentEvent();
+      }
+    }
+    window.setInterval(refreshItinerary, 30000);
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) refreshItinerary();
+    });
+
+    const storageKey = "taian-family-trip-2027-checklist";
+    const checklistInputs = [...document.querySelectorAll("#checklist input")];
+    const statusEl = document.getElementById("check-status");
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+      const legacyGrandmaItems = new Set(["toothbrush", "slippers", "warm-clothes", "towels"]);
+      checklistInputs.forEach(input => {
+        const item = input.dataset.item;
+        input.checked = saved[item] === true
+          || (saved[item] === undefined && legacyGrandmaItems.has(item) && saved.grandma === true);
+      });
+      checklistInputs.forEach(input => input.addEventListener("change", () => {
+        const state = Object.fromEntries(checklistInputs.map(item => [item.dataset.item, item.checked]));
+        try {
+          localStorage.setItem(storageKey, JSON.stringify(state));
+          statusEl.textContent = "清單狀態已儲存。";
+        } catch (error) {
+          statusEl.textContent = "無法儲存清單狀態，請確認瀏覽器允許使用本機儲存空間。";
+          console.error("Unable to save checklist state.", error);
+        }
+      }));
+    } catch (error) {
+      statusEl.textContent = "無法讀取已儲存的清單狀態；仍可勾選，但狀態可能無法保留。";
+      console.error("Unable to load checklist state.", error);
+      checklistInputs.forEach(input => input.addEventListener("change", () => {
+        const state = Object.fromEntries(checklistInputs.map(item => [item.dataset.item, item.checked]));
+        try {
+          localStorage.setItem(storageKey, JSON.stringify(state));
+          statusEl.textContent = "清單狀態已儲存。";
+        } catch (saveError) {
+          statusEl.textContent = "無法儲存清單狀態，請確認瀏覽器允許使用本機儲存空間。";
+          console.error("Unable to save checklist state.", saveError);
+        }
+      }));
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      if (window.lucide) window.lucide.createIcons();
+    });
+    document.querySelectorAll(".map-link").forEach(link => {
+      const card = link.closest(".parking-row, .event, .berry-card, .lead-card");
+      const destination = card?.querySelector("h3, h4, .parking-name")?.textContent.trim() || "行程地點";
+      Array.from(link.childNodes)
+        .filter(node => node.nodeType === Node.TEXT_NODE)
+        .forEach(node => node.remove());
+      link.append(document.createTextNode("導航"));
+      link.setAttribute("aria-label", `Google 地圖導航至${destination}`);
+    });
+    const highlightDetails = document.querySelector(".highlight-details");
+    const highlightToggle = document.querySelector(".highlight-toggle");
+    document.querySelector(".highlight-summary").addEventListener("click", () => {
+      requestAnimationFrame(() => {
+        highlightToggle.textContent = highlightDetails.open ? "收合" : "展開";
+      });
+    });
+
+    const backToTopButton = document.getElementById("back-to-top");
+    window.addEventListener("scroll", () => {
+      backToTopButton.classList.toggle("is-visible", window.scrollY > 420);
+    }, { passive: true });
+    backToTopButton.addEventListener("click", () => {
+      window.scrollTo({ top: 0 });
+    });
+
+    const facilityDialog = document.getElementById("facility-dialog");
+    document.getElementById("facility-image-button").addEventListener("click", () => {
+      facilityDialog.showModal();
+    });
+    facilityDialog.addEventListener("click", event => {
+      if (event.target === facilityDialog) facilityDialog.close();
+    });
+
+    const menuDialog = document.getElementById("menu-dialog");
+    document.getElementById("menu-button").addEventListener("click", () => {
+      menuDialog.showModal();
+    });
+    menuDialog.addEventListener("click", event => {
+      if (event.target === menuDialog) menuDialog.close();
+    });
+
+    // 家庭小車：滑鼠移動時跟著游標跑；手機點一下畫面，車子會開到點的位置。
+    function setupFamilyCars() {
+      const names = [...document.querySelectorAll(".family .person")].map(person => person.textContent.trim());
+      const hairColors = ["#4A342A", "#2F2A28", "#6B4630", "#3B2C25"];
+      const half = Math.ceil(names.length / 2);
+      const layer = document.createElement("div");
+      layer.className = "family-cars is-idle";
+      layer.setAttribute("aria-hidden", "true");
+
+      const passengerSvg = (name, index) => {
+        const x = 20 + index * 20;
+        const hair = name === "阿祖" ? "#C9C6C1" : hairColors[index % hairColors.length];
+        const napping = name === "萬萬";
+        const eyes = napping
+          ? `<path d="M${x - 5} 25q1.5 1.6 3 0M${x + 2} 25q1.5 1.6 3 0" fill="none" stroke="#3A322A" stroke-width="1"/>`
+          : `<circle cx="${x - 3}" cy="25" r="1.1" fill="#3A322A"/><circle cx="${x + 3.5}" cy="25" r="1.1" fill="#3A322A"/>`;
+        return `<g class="passenger"><circle cx="${x}" cy="25" r="9" fill="#FFDDBF"/>
+          <path d="M${x - 9.5} 25a9.5 9.5 0 0 1 19 0q-4-5-9.5-5t-9.5 5z" fill="${hair}"/>${eyes}
+          <path d="M${x - 2} 29q2.2 2 4.4 0" fill="none" stroke="#B4553A" stroke-width="1.1" stroke-linecap="round"/></g>`;
+      };
+      const wheelSvg = x => `<g class="wheel" data-x="${x}"><circle cx="${x}" cy="59" r="9" fill="#3A322A"/><circle cx="${x}" cy="59" r="4.5" fill="#F3ECE1"/><path d="M${x - 4} 59h8M${x} 55v8" stroke="#8D7C6A" stroke-width="1.2"/></g>`;
+
+      const cars = [[names.slice(0, half), "#7A5A3C"], [names.slice(half), "#96704A"]].map(([riders, color]) => {
+        const element = document.createElement("div");
+        element.className = "family-car";
+        element.innerHTML = `<svg viewBox="0 0 120 70">
+          <path d="M90 36l7-17" stroke="#7D8C90" stroke-width="3" stroke-linecap="round"/>
+          <g>${riders.map(passengerSvg).join("")}</g>
+          <path d="M5 40q0-7 7-7h82q20 2 22 15v8q0 4-4 4H9q-4 0-4-4z" fill="${color}"/>
+          <circle cx="111" cy="46" r="3.5" fill="#FFE9A8"/>
+          ${riders.map((name, index) => `<g transform="translate(${20 + index * 20} 48)"><text>${name.slice(-1)}</text></g>`).join("")}
+          ${wheelSvg(28)}${wheelSvg(92)}</svg>`;
+        layer.append(element);
+        return {
+          element,
+          labels: [...element.querySelectorAll("text")],
+          wheels: [...element.querySelectorAll(".wheel")],
+          x: 0, y: 0, roll: 0
+        };
+      });
+      document.body.append(layer);
+
+      const pointer = { x: 0, y: 0 };
+      const gap = 112;
+      let facing = 1;
+      let frame = 0;
+      let lastTime = 0;
+      let lastMove = 0;
+      let hideWhenIdle = false;
+
+      function drive(now) {
+        const delta = Math.min((now - lastTime) / 16.67, 3);
+        lastTime = now;
+        let moving = false;
+        cars.forEach((car, index) => {
+          const targetX = index === 0 ? pointer.x - facing * 58 : cars[0].x - facing * gap;
+          const targetY = index === 0 ? pointer.y + 42 : cars[0].y;
+          const ease = 1 - Math.pow(index === 0 ? 0.82 : 0.86, delta);
+          const stepX = (targetX - car.x) * ease;
+          car.x += stepX;
+          car.y += (targetY - car.y) * ease;
+          car.roll += Math.abs(stepX) * 6;
+          if (Math.abs(targetX - car.x) + Math.abs(targetY - car.y) > 0.5) moving = true;
+          car.element.style.transform = `translate(${car.x}px, ${car.y}px)`;
+          // 用 SVG 座標翻轉／旋轉，不用 CSS transform-box，避免 Safari 上文字脫離車身
+          car.wheels.forEach(wheel => wheel.setAttribute("transform", `rotate(${car.roll % 360} ${wheel.dataset.x} 59)`));
+          car.labels.forEach(label => label.setAttribute("transform", `scale(${facing} 1)`));
+          car.element.classList.toggle("faces-left", facing < 0);
+        });
+        const idle = now - lastMove > 900;
+        if (moving || !idle) {
+          frame = window.requestAnimationFrame(drive);
+          return;
+        }
+        frame = 0;
+        layer.classList.add("is-idle");
+        if (hideWhenIdle) layer.classList.remove("is-visible");
+      }
+
+      function driveTo(x, y) {
+        if (Math.abs(x - pointer.x) > 2) facing = x > pointer.x ? 1 : -1;
+        pointer.x = x;
+        pointer.y = y;
+        if (!layer.classList.contains("is-visible")) {
+          cars.forEach((car, index) => {
+            car.x = x - facing * (170 + index * gap);
+            car.y = y + 42;
+          });
+        }
+        layer.classList.add("is-visible");
+        layer.classList.remove("is-idle");
+        lastMove = performance.now();
+        if (!frame) {
+          lastTime = lastMove;
+          frame = window.requestAnimationFrame(drive);
+        }
+      }
+
+      window.addEventListener("pointermove", event => {
+        if (event.pointerType !== "mouse") return;
+        hideWhenIdle = false;
+        driveTo(event.clientX, event.clientY);
+      }, { passive: true });
+      window.addEventListener("pointerup", event => {
+        if (event.pointerType === "mouse") return;
+        hideWhenIdle = true;
+        driveTo(event.clientX, event.clientY);
+      }, { passive: true });
+      document.documentElement.addEventListener("mouseleave", () => layer.classList.remove("is-visible"));
+    }
+    if (!reducedMotion.matches) setupFamilyCars();
+  </script>
+</body>
+</html>
